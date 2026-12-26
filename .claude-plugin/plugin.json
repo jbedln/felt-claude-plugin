@@ -1,0 +1,19 @@
+{
+  "name": "felt",
+  "displayName": "Felt",
+  "version": "1.0.0",
+  "description": "Claude finally knows you as a runner. Your runs, how they felt and your plan, in one place it reads before it answers.",
+  "author": {
+    "name": "8px LLC",
+    "email": "hello@felt.run",
+    "url": "https://felt.run"
+  },
+  "homepage": "https://felt.run/connect",
+  "license": "MIT",
+  "keywords": ["running", "running app", "training plan"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://felt.run/connect",
+  "supportUrl": "https://felt.run/connect#help",
+  "privacyPolicyUrl": "https://felt.run/privacy",
+  "termsOfServiceUrl": "https://felt.run/terms"
+}

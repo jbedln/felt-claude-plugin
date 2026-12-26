@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "felt": {
+      "type": "http",
+      "url": "https://felt.run/mcp"
+    }
+  }
+}
