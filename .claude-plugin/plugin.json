@@ -1,7 +1,7 @@
 {
-  "name": "felt",
+  "name": "felt-run",
   "displayName": "Felt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Claude finally knows you as a runner. Your runs, how they felt and your plan, in one place it reads before it answers.",
   "author": {
     "name": "8px LLC",

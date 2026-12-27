@@ -28,7 +28,9 @@ It starts from the weeks you really ran and the days you can run. Claude writes 
 Running is hard enough without explaining it in every new chat.
 Focus on the fun part.
 
-For runners aged 16 and over, with a Felt account. Felt gives no medical advice.
+What Claude can do in Felt, when you ask: log, change, move and cancel sessions, write your plan, send sessions to your Garmin or COROS watch, delete a session type, and erase facts from your runner page for good. It never pays, posts or messages anyone.
+
+You need a Felt account. Felt gives no medical advice.
 
 Felt is in private beta, free for now. Accounts are by invitation: join the list at https://felt.run
 
